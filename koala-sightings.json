@@ -3,25 +3,48 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1155789,
+      "id": 1156194,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          153.10075530753164,
-          -27.834894240650243
+          152.95527489988163,
+          -27.245240600255517
         ]
       },
       "properties": {
-        "locality": "Tamborine",
-        "objectid": 1155789,
-        "globalid": "{4C2ADCAA-821F-48CD-8365-0F057A62920B}",
-        "sighttime": 1796025600000,
+        "locality": "Kurwongbah",
+        "objectid": 1156194,
+        "globalid": "{8E761120-42B1-4C70-94D6-36680FFF2524}",
+        "sighttime": 1796192220000,
         "joeypresent": "No",
         "numberofkoala": 1,
         "koalacondifinal": "Healthy",
-        "lga": "Logan City",
-        "sighting_lat_wgs84": -27.834894240000001,
-        "sighting_long_wgs84": 153.10075530999998
+        "lga": "Moreton Bay City",
+        "sighting_lat_wgs84": -27.245240599999999,
+        "sighting_long_wgs84": 152.95527489999998
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1155794,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.95761030043136,
+          -27.245911100006815
+        ]
+      },
+      "properties": {
+        "locality": "Kurwongbah",
+        "objectid": 1155794,
+        "globalid": "{94F0F2FD-C4C6-4A7F-B88D-8AFBE5FBF120}",
+        "sighttime": 1796193120000,
+        "joeypresent": "No",
+        "numberofkoala": 1,
+        "koalacondifinal": "Healthy",
+        "lga": "Moreton Bay City",
+        "sighting_lat_wgs84": -27.245911099999997,
+        "sighting_long_wgs84": 152.95761030000003
       }
     },
     {
@@ -68,29 +91,6 @@
         "lga": null,
         "sighting_lat_wgs84": -27.964369300000001,
         "sighting_long_wgs84": 153.22233889999998
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 1156589,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          153.36595879965711,
-          -27.930678843160162
-        ]
-      },
-      "properties": {
-        "locality": "Arundel",
-        "objectid": 1156589,
-        "globalid": "{6AEE4CD8-D835-412F-806E-57EAE87C61E3}",
-        "sighttime": 1796021400000,
-        "joeypresent": "No",
-        "numberofkoala": 1,
-        "koalacondifinal": "Healthy",
-        "lga": "Gold Coast City",
-        "sighting_lat_wgs84": -27.930678839999999,
-        "sighting_long_wgs84": 153.36595880000002
       }
     }
   ]
