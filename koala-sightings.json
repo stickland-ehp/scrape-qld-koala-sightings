@@ -3,52 +3,6 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1156194,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          152.95527489988163,
-          -27.245240600255517
-        ]
-      },
-      "properties": {
-        "locality": "Kurwongbah",
-        "objectid": 1156194,
-        "globalid": "{8E761120-42B1-4C70-94D6-36680FFF2524}",
-        "sighttime": 1796192220000,
-        "joeypresent": "No",
-        "numberofkoala": 1,
-        "koalacondifinal": "Healthy",
-        "lga": "Moreton Bay City",
-        "sighting_lat_wgs84": -27.245240599999999,
-        "sighting_long_wgs84": 152.95527489999998
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 1155794,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          152.95761030043136,
-          -27.245911100006815
-        ]
-      },
-      "properties": {
-        "locality": "Kurwongbah",
-        "objectid": 1155794,
-        "globalid": "{94F0F2FD-C4C6-4A7F-B88D-8AFBE5FBF120}",
-        "sighttime": 1796193120000,
-        "joeypresent": "No",
-        "numberofkoala": 1,
-        "koalacondifinal": "Healthy",
-        "lga": "Moreton Bay City",
-        "sighting_lat_wgs84": -27.245911099999997,
-        "sighting_long_wgs84": 152.95761030000003
-      }
-    },
-    {
-      "type": "Feature",
       "id": 1086921,
       "geometry": {
         "type": "Point",
