@@ -46,6 +46,29 @@
         "sighting_lat_wgs84": -27.964369300000001,
         "sighting_long_wgs84": 153.22233889999998
       }
+    },
+    {
+      "type": "Feature",
+      "id": 1157004,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.09230197475682,
+          -27.528049743553421
+        ]
+      },
+      "properties": {
+        "locality": "Mount Gravatt East",
+        "objectid": 1157004,
+        "globalid": "{1171E48E-F93A-481C-A95D-F51832120E3C}",
+        "sighttime": 1796445000000,
+        "joeypresent": "No",
+        "numberofkoala": 1,
+        "koalacondifinal": "Healthy",
+        "lga": "Brisbane City",
+        "sighting_lat_wgs84": -27.52804974,
+        "sighting_long_wgs84": 153.09230196999999
+      }
     }
   ]
 }
