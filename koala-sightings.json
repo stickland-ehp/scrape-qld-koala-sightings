@@ -3,29 +3,6 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1157394,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          153.00003261808979,
-          -26.755446120345901
-        ]
-      },
-      "properties": {
-        "locality": "Glenview",
-        "objectid": 1157394,
-        "globalid": "{9E283DBB-54B8-4274-B68D-90A98A7945C7}",
-        "sighttime": 1796676780000,
-        "joeypresent": "No",
-        "numberofkoala": 1,
-        "koalacondifinal": "Healthy",
-        "lga": "Sunshine Coast Regional",
-        "sighting_lat_wgs84": -26.755446120000002,
-        "sighting_long_wgs84": 153.00003262000001
-      }
-    },
-    {
-      "type": "Feature",
       "id": 1157395,
       "geometry": {
         "type": "Point",
