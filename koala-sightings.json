@@ -3,29 +3,6 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1157395,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          153.09234299452766,
-          -27.528470619274707
-        ]
-      },
-      "properties": {
-        "locality": "Mount Gravatt East",
-        "objectid": 1157395,
-        "globalid": "{F80C152F-6659-41CA-8DD4-A03802E8E15A}",
-        "sighttime": 1796683380000,
-        "joeypresent": "No",
-        "numberofkoala": 1,
-        "koalacondifinal": "Healthy",
-        "lga": "Brisbane City",
-        "sighting_lat_wgs84": -27.52847062,
-        "sighting_long_wgs84": 153.09234298999999
-      }
-    },
-    {
-      "type": "Feature",
       "id": 1086921,
       "geometry": {
         "type": "Point",
@@ -68,6 +45,29 @@
         "lga": null,
         "sighting_lat_wgs84": -27.964369300000001,
         "sighting_long_wgs84": 153.22233889999998
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1157017,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.01365148293721,
+          -26.389472755146617
+        ]
+      },
+      "properties": {
+        "locality": "Tewantin",
+        "objectid": 1157017,
+        "globalid": "{63DF3A25-8F65-4784-AD28-B024EBD63219}",
+        "sighttime": 1796800560000,
+        "joeypresent": "No",
+        "numberofkoala": 1,
+        "koalacondifinal": "Healthy",
+        "lga": "Noosa Shire",
+        "sighting_lat_wgs84": -26.389472749999999,
+        "sighting_long_wgs84": 153.01365147999999
       }
     }
   ]
