@@ -49,25 +49,25 @@
     },
     {
       "type": "Feature",
-      "id": 1157017,
+      "id": 1158992,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          153.01365148293721,
-          -26.389472755146617
+          152.96176939599232,
+          -26.264275161612435
         ]
       },
       "properties": {
-        "locality": "Tewantin",
-        "objectid": 1157017,
-        "globalid": "{63DF3A25-8F65-4784-AD28-B024EBD63219}",
-        "sighttime": 1796800560000,
+        "locality": "Cootharaba",
+        "objectid": 1158992,
+        "globalid": "{40EA8EA7-3161-40E8-8D69-5C46233ED835}",
+        "sighttime": 1796879700000,
         "joeypresent": "No",
         "numberofkoala": 1,
         "koalacondifinal": "Healthy",
         "lga": "Noosa Shire",
-        "sighting_lat_wgs84": -26.389472749999999,
-        "sighting_long_wgs84": 153.01365147999999
+        "sighting_lat_wgs84": -26.26427516,
+        "sighting_long_wgs84": 152.96176940000001
       }
     }
   ]
