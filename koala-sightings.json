@@ -49,25 +49,25 @@
     },
     {
       "type": "Feature",
-      "id": 1158992,
+      "id": 1158595,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          152.96176939599232,
-          -26.264275161612435
+          153.36621724676098,
+          -28.093088936857118
         ]
       },
       "properties": {
-        "locality": "Cootharaba",
-        "objectid": 1158992,
-        "globalid": "{40EA8EA7-3161-40E8-8D69-5C46233ED835}",
-        "sighttime": 1796879700000,
+        "locality": "Mudgeeraba",
+        "objectid": 1158595,
+        "globalid": "{4BC2EB18-E7E3-4F3C-AB8E-C258576E474F}",
+        "sighttime": 1797029340000,
         "joeypresent": "No",
         "numberofkoala": 1,
         "koalacondifinal": "Healthy",
-        "lga": "Noosa Shire",
-        "sighting_lat_wgs84": -26.26427516,
-        "sighting_long_wgs84": 152.96176940000001
+        "lga": "Gold Coast City",
+        "sighting_lat_wgs84": -28.093088940000001,
+        "sighting_long_wgs84": 153.36621725000001
       }
     }
   ]
