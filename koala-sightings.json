@@ -46,29 +46,6 @@
         "sighting_lat_wgs84": -27.964369300000001,
         "sighting_long_wgs84": 153.22233889999998
       }
-    },
-    {
-      "type": "Feature",
-      "id": 1158595,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          153.36621724676098,
-          -28.093088936857118
-        ]
-      },
-      "properties": {
-        "locality": "Mudgeeraba",
-        "objectid": 1158595,
-        "globalid": "{4BC2EB18-E7E3-4F3C-AB8E-C258576E474F}",
-        "sighttime": 1797029340000,
-        "joeypresent": "No",
-        "numberofkoala": 1,
-        "koalacondifinal": "Healthy",
-        "lga": "Gold Coast City",
-        "sighting_lat_wgs84": -28.093088940000001,
-        "sighting_long_wgs84": 153.36621725000001
-      }
     }
   ]
 }
