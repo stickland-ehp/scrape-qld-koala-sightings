@@ -26,25 +26,25 @@
     },
     {
       "type": "Feature",
-      "id": 1158604,
+      "id": 1159006,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          153.07208117618904,
-          -27.544755990869309
+          153.17509417614335,
+          -28.015472529370218
         ]
       },
       "properties": {
-        "locality": "Mount Gravatt",
-        "objectid": 1158604,
-        "globalid": "{6B48B35A-7228-449D-9035-D53F2C7572AB}",
-        "sighttime": 1797269880000,
+        "locality": "Witheren",
+        "objectid": 1159006,
+        "globalid": "{2B543E39-8166-4FEB-84DA-A5E4AABDEDE2}",
+        "sighttime": 1797330900000,
         "joeypresent": "Not Sure",
         "numberofkoala": 1,
         "koalacondifinal": "Healthy",
-        "lga": "Brisbane City",
-        "sighting_lat_wgs84": -27.544755989999999,
-        "sighting_long_wgs84": 153.07208118
+        "lga": "Scenic Rim Regional",
+        "sighting_lat_wgs84": -28.01547253,
+        "sighting_long_wgs84": 153.17509418
       }
     },
     {
