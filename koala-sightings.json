@@ -26,29 +26,6 @@
     },
     {
       "type": "Feature",
-      "id": 1159006,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          153.17509417614335,
-          -28.015472529370218
-        ]
-      },
-      "properties": {
-        "locality": "Witheren",
-        "objectid": 1159006,
-        "globalid": "{2B543E39-8166-4FEB-84DA-A5E4AABDEDE2}",
-        "sighttime": 1797330900000,
-        "joeypresent": "Not Sure",
-        "numberofkoala": 1,
-        "koalacondifinal": "Healthy",
-        "lga": "Scenic Rim Regional",
-        "sighting_lat_wgs84": -28.01547253,
-        "sighting_long_wgs84": 153.17509418
-      }
-    },
-    {
-      "type": "Feature",
       "id": 1123337,
       "geometry": {
         "type": "Point",
@@ -68,6 +45,29 @@
         "lga": null,
         "sighting_lat_wgs84": -27.964369300000001,
         "sighting_long_wgs84": 153.22233889999998
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1160198,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.07560400671227,
+          -27.555366854091687
+        ]
+      },
+      "properties": {
+        "locality": "Upper Mount Gravatt",
+        "objectid": 1160198,
+        "globalid": "{7FEECC1F-B47E-44DD-85EA-1A2AADE2644F}",
+        "sighttime": 1797408540000,
+        "joeypresent": "No",
+        "numberofkoala": 1,
+        "koalacondifinal": "Healthy",
+        "lga": "Brisbane City",
+        "sighting_lat_wgs84": -27.555366849999999,
+        "sighting_long_wgs84": 153.07560401000001
       }
     }
   ]
