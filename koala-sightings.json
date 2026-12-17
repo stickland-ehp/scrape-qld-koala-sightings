@@ -46,29 +46,6 @@
         "sighting_lat_wgs84": -27.964369300000001,
         "sighting_long_wgs84": 153.22233889999998
       }
-    },
-    {
-      "type": "Feature",
-      "id": 1160198,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          153.07560400671227,
-          -27.555366854091687
-        ]
-      },
-      "properties": {
-        "locality": "Upper Mount Gravatt",
-        "objectid": 1160198,
-        "globalid": "{7FEECC1F-B47E-44DD-85EA-1A2AADE2644F}",
-        "sighttime": 1797408540000,
-        "joeypresent": "No",
-        "numberofkoala": 1,
-        "koalacondifinal": "Healthy",
-        "lga": "Brisbane City",
-        "sighting_lat_wgs84": -27.555366849999999,
-        "sighting_long_wgs84": 153.07560401000001
-      }
     }
   ]
 }
