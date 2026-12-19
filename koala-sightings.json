@@ -46,6 +46,29 @@
         "sighting_lat_wgs84": -27.964369300000001,
         "sighting_long_wgs84": 153.22233889999998
       }
+    },
+    {
+      "type": "Feature",
+      "id": 1161407,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.36660826364115,
+          -27.929748882242396
+        ]
+      },
+      "properties": {
+        "locality": "Arundel",
+        "objectid": 1161407,
+        "globalid": "{22C6EC9A-68D7-4F19-B9C8-CA668D971027}",
+        "sighttime": 1797663420000,
+        "joeypresent": "Not Sure",
+        "numberofkoala": 1,
+        "koalacondifinal": "Healthy",
+        "lga": "Gold Coast City",
+        "sighting_lat_wgs84": -27.929748880000002,
+        "sighting_long_wgs84": 153.36660825999999
+      }
     }
   ]
 }
