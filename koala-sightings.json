@@ -49,25 +49,48 @@
     },
     {
       "type": "Feature",
-      "id": 1161407,
+      "id": 1162211,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          153.36660826364115,
-          -27.929748882242396
+          153.02933950026065,
+          -27.181303000377291
         ]
       },
       "properties": {
-        "locality": "Arundel",
-        "objectid": 1161407,
-        "globalid": "{22C6EC9A-68D7-4F19-B9C8-CA668D971027}",
-        "sighttime": 1797663420000,
-        "joeypresent": "Not Sure",
+        "locality": "Deception Bay",
+        "objectid": 1162211,
+        "globalid": "{A68F4564-7239-4684-B993-85573ED0D94E}",
+        "sighttime": 1797723780000,
+        "joeypresent": "No",
         "numberofkoala": 1,
         "koalacondifinal": "Healthy",
-        "lga": "Gold Coast City",
-        "sighting_lat_wgs84": -27.929748880000002,
-        "sighting_long_wgs84": 153.36660825999999
+        "lga": "Moreton Bay City",
+        "sighting_lat_wgs84": -27.181303,
+        "sighting_long_wgs84": 153.02933950000002
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1164212,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.96749779984555,
+          -27.302530255874668
+        ]
+      },
+      "properties": {
+        "locality": "Strathpine",
+        "objectid": 1164212,
+        "globalid": "{E7AAF032-5E40-4112-A933-B2E8F1ACC9D0}",
+        "sighttime": 1797738000000,
+        "joeypresent": "Yes",
+        "numberofkoala": 5,
+        "koalacondifinal": "Healthy",
+        "lga": "Moreton Bay City",
+        "sighting_lat_wgs84": -27.302530259999997,
+        "sighting_long_wgs84": 152.96749779999999
       }
     }
   ]
