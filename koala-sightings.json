@@ -46,52 +46,6 @@
         "sighting_lat_wgs84": -27.964369300000001,
         "sighting_long_wgs84": 153.22233889999998
       }
-    },
-    {
-      "type": "Feature",
-      "id": 1162211,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          153.02933950026065,
-          -27.181303000377291
-        ]
-      },
-      "properties": {
-        "locality": "Deception Bay",
-        "objectid": 1162211,
-        "globalid": "{A68F4564-7239-4684-B993-85573ED0D94E}",
-        "sighttime": 1797723780000,
-        "joeypresent": "No",
-        "numberofkoala": 1,
-        "koalacondifinal": "Healthy",
-        "lga": "Moreton Bay City",
-        "sighting_lat_wgs84": -27.181303,
-        "sighting_long_wgs84": 153.02933950000002
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 1164212,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          152.96749779984555,
-          -27.302530255874668
-        ]
-      },
-      "properties": {
-        "locality": "Strathpine",
-        "objectid": 1164212,
-        "globalid": "{E7AAF032-5E40-4112-A933-B2E8F1ACC9D0}",
-        "sighttime": 1797738000000,
-        "joeypresent": "Yes",
-        "numberofkoala": 5,
-        "koalacondifinal": "Healthy",
-        "lga": "Moreton Bay City",
-        "sighting_lat_wgs84": -27.302530259999997,
-        "sighting_long_wgs84": 152.96749779999999
-      }
     }
   ]
 }
