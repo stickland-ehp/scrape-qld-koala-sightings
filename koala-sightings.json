@@ -46,6 +46,29 @@
         "sighting_lat_wgs84": -27.964369300000001,
         "sighting_long_wgs84": 153.22233889999998
       }
+    },
+    {
+      "type": "Feature",
+      "id": 1165016,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.99890044618434,
+          -27.894410695743847
+        ]
+      },
+      "properties": {
+        "locality": "Woodhill",
+        "objectid": 1165016,
+        "globalid": "{658C16CA-B3CE-411D-888B-BE650480F121}",
+        "sighttime": 1797992400000,
+        "joeypresent": "No",
+        "numberofkoala": 1,
+        "koalacondifinal": "Healthy",
+        "lga": "Logan City",
+        "sighting_lat_wgs84": -27.894410700000002,
+        "sighting_long_wgs84": 152.99890044999998
+      }
     }
   ]
 }
