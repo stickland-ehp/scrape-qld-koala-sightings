@@ -26,48 +26,25 @@
     },
     {
       "type": "Feature",
-      "id": 1165017,
+      "id": 1162216,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          151.99186303969654,
-          -27.5536810083277
+          152.61900826918423,
+          -27.308590088521022
         ]
       },
       "properties": {
-        "locality": "Prince Henry Heights",
-        "objectid": 1165017,
-        "globalid": "{A93A9383-52F8-42D6-A8A2-D992BD8977B5}",
-        "sighttime": 1798058040000,
+        "locality": "Dundas",
+        "objectid": 1162216,
+        "globalid": "{7B389E18-690D-469C-8C18-F859A8AB7A44}",
+        "sighttime": 1798171500000,
         "joeypresent": "Not Sure",
         "numberofkoala": 1,
         "koalacondifinal": "Healthy",
-        "lga": "Toowoomba Regional",
-        "sighting_lat_wgs84": -27.553681009999998,
-        "sighting_long_wgs84": 151.99186304
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 1164616,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          152.57645336737647,
-          -27.447297601822822
-        ]
-      },
-      "properties": {
-        "locality": "Lowood",
-        "objectid": 1164616,
-        "globalid": "{5C1CEF1F-687E-4E97-A300-873544CCEE65}",
-        "sighttime": 1798062780000,
-        "joeypresent": "No",
-        "numberofkoala": 1,
-        "koalacondifinal": "Healthy",
         "lga": "Somerset Regional",
-        "sighting_lat_wgs84": -27.447297599999999,
-        "sighting_long_wgs84": 152.57645337
+        "sighting_lat_wgs84": -27.308590089999999,
+        "sighting_long_wgs84": 152.61900826999999
       }
     },
     {
