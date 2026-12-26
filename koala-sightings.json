@@ -26,29 +26,6 @@
     },
     {
       "type": "Feature",
-      "id": 1162216,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          152.61900826918423,
-          -27.308590088521022
-        ]
-      },
-      "properties": {
-        "locality": "Dundas",
-        "objectid": 1162216,
-        "globalid": "{7B389E18-690D-469C-8C18-F859A8AB7A44}",
-        "sighttime": 1798171500000,
-        "joeypresent": "Not Sure",
-        "numberofkoala": 1,
-        "koalacondifinal": "Healthy",
-        "lga": "Somerset Regional",
-        "sighting_lat_wgs84": -27.308590089999999,
-        "sighting_long_wgs84": 152.61900826999999
-      }
-    },
-    {
-      "type": "Feature",
       "id": 1123337,
       "geometry": {
         "type": "Point",
