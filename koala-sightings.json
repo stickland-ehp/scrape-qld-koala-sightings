@@ -46,6 +46,52 @@
         "sighting_lat_wgs84": -27.964369300000001,
         "sighting_long_wgs84": 153.22233889999998
       }
+    },
+    {
+      "type": "Feature",
+      "id": 1162218,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.08162552635113,
+          -27.245068921122755
+        ]
+      },
+      "properties": {
+        "locality": "Clontarf",
+        "objectid": 1162218,
+        "globalid": "{3B0FD190-2752-46DF-AE15-84B6FA36605A}",
+        "sighttime": 1798340700000,
+        "joeypresent": "Not Sure",
+        "numberofkoala": 1,
+        "koalacondifinal": "Healthy",
+        "lga": "Moreton Bay City",
+        "sighting_lat_wgs84": -27.245068920000001,
+        "sighting_long_wgs84": 153.08162553
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1164622,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.37803508282812,
+          -27.096883136938182
+        ]
+      },
+      "properties": {
+        "locality": "Toogoolawah",
+        "objectid": 1164622,
+        "globalid": "{5FCB4B6F-4B8D-424B-9C32-3D24B2C10818}",
+        "sighttime": 1798359600000,
+        "joeypresent": "No",
+        "numberofkoala": 1,
+        "koalacondifinal": "Healthy",
+        "lga": "Somerset Regional",
+        "sighting_lat_wgs84": -27.096883140000003,
+        "sighting_long_wgs84": 152.37803507999999
+      }
     }
   ]
 }
