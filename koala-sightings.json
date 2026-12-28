@@ -26,6 +26,52 @@
     },
     {
       "type": "Feature",
+      "id": 1162224,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.95467649973151,
+          -27.244625699725418
+        ]
+      },
+      "properties": {
+        "locality": "Kurwongbah",
+        "objectid": 1162224,
+        "globalid": "{2E77964E-1CE7-424F-8F4C-7999A155AAB8}",
+        "sighttime": 1798459980000,
+        "joeypresent": "Not Sure",
+        "numberofkoala": 1,
+        "koalacondifinal": "Healthy",
+        "lga": "Moreton Bay City",
+        "sighting_lat_wgs84": -27.244625699999997,
+        "sighting_long_wgs84": 152.95467650000001
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1162222,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.99794086669618,
+          -27.434774598010481
+        ]
+      },
+      "properties": {
+        "locality": "Alderley",
+        "objectid": 1162222,
+        "globalid": "{D42A74CA-C440-4D61-827A-B329A0A02C10}",
+        "sighttime": 1798446540000,
+        "joeypresent": "No",
+        "numberofkoala": 1,
+        "koalacondifinal": "Healthy",
+        "lga": "Brisbane City",
+        "sighting_lat_wgs84": -27.434774600000001,
+        "sighting_long_wgs84": 152.99794086999998
+      }
+    },
+    {
+      "type": "Feature",
       "id": 1123337,
       "geometry": {
         "type": "Point",
@@ -49,48 +95,48 @@
     },
     {
       "type": "Feature",
-      "id": 1162218,
+      "id": 1165027,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          153.08162552635113,
-          -27.245068921122755
+          152.95467640001851,
+          -27.244626300314952
         ]
       },
       "properties": {
-        "locality": "Clontarf",
-        "objectid": 1162218,
-        "globalid": "{3B0FD190-2752-46DF-AE15-84B6FA36605A}",
-        "sighttime": 1798340700000,
-        "joeypresent": "Not Sure",
+        "locality": "Kurwongbah",
+        "objectid": 1165027,
+        "globalid": "{04E9A5E9-0E00-43EC-B515-61CF34481D2B}",
+        "sighttime": 1798459920000,
+        "joeypresent": "No",
         "numberofkoala": 1,
         "koalacondifinal": "Healthy",
         "lga": "Moreton Bay City",
-        "sighting_lat_wgs84": -27.245068920000001,
-        "sighting_long_wgs84": 153.08162553
+        "sighting_lat_wgs84": -27.244626299999997,
+        "sighting_long_wgs84": 152.95467640000001
       }
     },
     {
       "type": "Feature",
-      "id": 1164622,
+      "id": 1164625,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          152.37803508282812,
-          -27.096883136938182
+          153.03996746120055,
+          -27.52339588024569
         ]
       },
       "properties": {
-        "locality": "Toogoolawah",
-        "objectid": 1164622,
-        "globalid": "{5FCB4B6F-4B8D-424B-9C32-3D24B2C10818}",
-        "sighttime": 1798359600000,
+        "locality": "Tarragindi",
+        "objectid": 1164625,
+        "globalid": "{8D1E8526-7B49-423E-829B-3CA10433C25F}",
+        "sighttime": 1798490100000,
         "joeypresent": "No",
         "numberofkoala": 1,
         "koalacondifinal": "Healthy",
-        "lga": "Somerset Regional",
-        "sighting_lat_wgs84": -27.096883140000003,
-        "sighting_long_wgs84": 152.37803507999999
+        "lga": "Brisbane City",
+        "sighting_lat_wgs84": -27.523395879999999,
+        "sighting_long_wgs84": 153.03996745999999
       }
     }
   ]
