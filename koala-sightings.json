@@ -26,52 +26,6 @@
     },
     {
       "type": "Feature",
-      "id": 1162224,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          152.95467649973151,
-          -27.244625699725418
-        ]
-      },
-      "properties": {
-        "locality": "Kurwongbah",
-        "objectid": 1162224,
-        "globalid": "{2E77964E-1CE7-424F-8F4C-7999A155AAB8}",
-        "sighttime": 1798459980000,
-        "joeypresent": "Not Sure",
-        "numberofkoala": 1,
-        "koalacondifinal": "Healthy",
-        "lga": "Moreton Bay City",
-        "sighting_lat_wgs84": -27.244625699999997,
-        "sighting_long_wgs84": 152.95467650000001
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 1162222,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          152.99794086669618,
-          -27.434774598010481
-        ]
-      },
-      "properties": {
-        "locality": "Alderley",
-        "objectid": 1162222,
-        "globalid": "{D42A74CA-C440-4D61-827A-B329A0A02C10}",
-        "sighttime": 1798446540000,
-        "joeypresent": "No",
-        "numberofkoala": 1,
-        "koalacondifinal": "Healthy",
-        "lga": "Brisbane City",
-        "sighting_lat_wgs84": -27.434774600000001,
-        "sighting_long_wgs84": 152.99794086999998
-      }
-    },
-    {
-      "type": "Feature",
       "id": 1123337,
       "geometry": {
         "type": "Point",
@@ -95,29 +49,6 @@
     },
     {
       "type": "Feature",
-      "id": 1165027,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          152.95467640001851,
-          -27.244626300314952
-        ]
-      },
-      "properties": {
-        "locality": "Kurwongbah",
-        "objectid": 1165027,
-        "globalid": "{04E9A5E9-0E00-43EC-B515-61CF34481D2B}",
-        "sighttime": 1798459920000,
-        "joeypresent": "No",
-        "numberofkoala": 1,
-        "koalacondifinal": "Healthy",
-        "lga": "Moreton Bay City",
-        "sighting_lat_wgs84": -27.244626299999997,
-        "sighting_long_wgs84": 152.95467640000001
-      }
-    },
-    {
-      "type": "Feature",
       "id": 1164625,
       "geometry": {
         "type": "Point",
@@ -137,6 +68,29 @@
         "lga": "Brisbane City",
         "sighting_lat_wgs84": -27.523395879999999,
         "sighting_long_wgs84": 153.03996745999999
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1164626,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.41961480955646,
+          -28.148579745848529
+        ]
+      },
+      "properties": {
+        "locality": "Tallebudgera",
+        "objectid": 1164626,
+        "globalid": "{E42D021A-717B-4775-8A92-347CD37EDBD1}",
+        "sighttime": 1798495200000,
+        "joeypresent": "No",
+        "numberofkoala": 1,
+        "koalacondifinal": "Healthy",
+        "lga": "Gold Coast City",
+        "sighting_lat_wgs84": -28.14857975,
+        "sighting_long_wgs84": 153.41961481000001
       }
     }
   ]
