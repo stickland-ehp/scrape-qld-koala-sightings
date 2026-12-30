@@ -49,48 +49,48 @@
     },
     {
       "type": "Feature",
-      "id": 1164625,
+      "id": 1165416,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          153.03996746120055,
-          -27.52339588024569
+          152.37828356132729,
+          -27.096710749649702
         ]
       },
       "properties": {
-        "locality": "Tarragindi",
-        "objectid": 1164625,
-        "globalid": "{8D1E8526-7B49-423E-829B-3CA10433C25F}",
-        "sighttime": 1798490100000,
+        "locality": "Toogoolawah",
+        "objectid": 1165416,
+        "globalid": "{A30E7436-70B8-42A9-BFFD-52CBDBC1BD59}",
+        "sighttime": 1798618500000,
         "joeypresent": "No",
         "numberofkoala": 1,
         "koalacondifinal": "Healthy",
-        "lga": "Brisbane City",
-        "sighting_lat_wgs84": -27.523395879999999,
-        "sighting_long_wgs84": 153.03996745999999
+        "lga": "Somerset Regional",
+        "sighting_lat_wgs84": -27.09671075,
+        "sighting_long_wgs84": 152.37828356
       }
     },
     {
       "type": "Feature",
-      "id": 1164626,
+      "id": 1166616,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          153.41961480955646,
-          -28.148579745848529
+          153.00769928898382,
+          -26.384605831724951
         ]
       },
       "properties": {
-        "locality": "Tallebudgera",
-        "objectid": 1164626,
-        "globalid": "{E42D021A-717B-4775-8A92-347CD37EDBD1}",
-        "sighttime": 1798495200000,
-        "joeypresent": "No",
+        "locality": "Tewantin",
+        "objectid": 1166616,
+        "globalid": "{1C80A945-3D8C-4AE6-8C19-A79F9BE5822F}",
+        "sighttime": 1798606320000,
+        "joeypresent": "Not Sure",
         "numberofkoala": 1,
         "koalacondifinal": "Healthy",
-        "lga": "Gold Coast City",
-        "sighting_lat_wgs84": -28.14857975,
-        "sighting_long_wgs84": 153.41961481000001
+        "lga": "Noosa Shire",
+        "sighting_lat_wgs84": -26.384605829999998,
+        "sighting_long_wgs84": 153.00769929000001
       }
     }
   ]
