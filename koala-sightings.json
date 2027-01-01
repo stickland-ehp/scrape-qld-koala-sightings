@@ -46,52 +46,6 @@
         "sighting_lat_wgs84": -27.964369300000001,
         "sighting_long_wgs84": 153.22233889999998
       }
-    },
-    {
-      "type": "Feature",
-      "id": 1166617,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          153.04217024076993,
-          -27.536833015869405
-        ]
-      },
-      "properties": {
-        "locality": "Nathan",
-        "objectid": 1166617,
-        "globalid": "{0E0909E3-F9AB-42FF-8D24-5EB181BD5D29}",
-        "sighttime": 1798673880000,
-        "joeypresent": "Yes",
-        "numberofkoala": 1,
-        "koalacondifinal": "Healthy",
-        "lga": "Brisbane City",
-        "sighting_lat_wgs84": -27.53683302,
-        "sighting_long_wgs84": 153.04217024000002
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 1166618,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          153.18603576679666,
-          -27.523475208627154
-        ]
-      },
-      "properties": {
-        "locality": "Capalaba",
-        "objectid": 1166618,
-        "globalid": "{3FEC21F4-82AE-4E28-A32B-5ADDC7D7A350}",
-        "sighttime": 1798658100000,
-        "joeypresent": "No",
-        "numberofkoala": 1,
-        "koalacondifinal": "Healthy",
-        "lga": "Redland City",
-        "sighting_lat_wgs84": -27.523475209999997,
-        "sighting_long_wgs84": 153.18603577000002
-      }
     }
   ]
 }
