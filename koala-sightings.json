@@ -46,6 +46,52 @@
         "sighting_lat_wgs84": -27.964369300000001,
         "sighting_long_wgs84": 153.22233889999998
       }
+    },
+    {
+      "type": "Feature",
+      "id": 1166621,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.96757137905385,
+          -27.302548149226592
+        ]
+      },
+      "properties": {
+        "locality": "Strathpine",
+        "objectid": 1166621,
+        "globalid": "{68A61AD9-16F8-4AD8-88F5-23C9954EF14C}",
+        "sighttime": 1798863060000,
+        "joeypresent": "No",
+        "numberofkoala": 1,
+        "koalacondifinal": "Healthy",
+        "lga": "Moreton Bay City",
+        "sighting_lat_wgs84": -27.30254815,
+        "sighting_long_wgs84": 152.96757138000001
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1167023,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.96757137905385,
+          -27.302548149226592
+        ]
+      },
+      "properties": {
+        "locality": "Strathpine",
+        "objectid": 1167023,
+        "globalid": "{3E79CF63-E654-41DF-A618-E1F0B29FCA6D}",
+        "sighttime": 1798863060000,
+        "joeypresent": "No",
+        "numberofkoala": 1,
+        "koalacondifinal": "Healthy",
+        "lga": "Moreton Bay City",
+        "sighting_lat_wgs84": -27.30254815,
+        "sighting_long_wgs84": 152.96757138000001
+      }
     }
   ]
 }
